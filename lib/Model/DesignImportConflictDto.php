@@ -61,7 +61,7 @@ class DesignImportConflictDto implements ModelInterface, ArrayAccess, \JsonSeria
         'missing_images_conflict' => '\Aurigma\AssetProcessor\Model\MissingImagesConflictDto',
         'missing_color_profiles_conflict' => '\Aurigma\AssetProcessor\Model\MissingColorProfilesConflictDto',
         'missing_palettes_conflict' => '\Aurigma\AssetProcessor\Model\MissingPalettesConflictDto',
-        'identification_conflict' => '\Aurigma\AssetProcessor\Model\DesignCreateConflictDtoIdentificationConflict',
+        'identification_conflict' => '\Aurigma\AssetProcessor\Model\DataAttributeImportConflictDtoIdentificationConflict',
         'description' => 'string',
         'type' => '\Aurigma\AssetProcessor\Model\ConflictType'
     ];
@@ -470,7 +470,7 @@ class DesignImportConflictDto implements ModelInterface, ArrayAccess, \JsonSeria
     /**
      * Gets identification_conflict
      *
-     * @return \Aurigma\AssetProcessor\Model\DesignCreateConflictDtoIdentificationConflict|null
+     * @return \Aurigma\AssetProcessor\Model\DataAttributeImportConflictDtoIdentificationConflict|null
      */
     public function getIdentificationConflict()
     {
@@ -480,7 +480,7 @@ class DesignImportConflictDto implements ModelInterface, ArrayAccess, \JsonSeria
     /**
      * Sets identification_conflict
      *
-     * @param \Aurigma\AssetProcessor\Model\DesignCreateConflictDtoIdentificationConflict|null $identification_conflict identification_conflict
+     * @param \Aurigma\AssetProcessor\Model\DataAttributeImportConflictDtoIdentificationConflict|null $identification_conflict identification_conflict
      *
      * @return self
      */

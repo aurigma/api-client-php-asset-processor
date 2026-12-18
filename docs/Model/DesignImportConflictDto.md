@@ -8,7 +8,7 @@ Name | Type | Description | Notes
 **missing_images_conflict** | [**\Aurigma\AssetProcessor\Model\MissingImagesConflictDto**](MissingImagesConflictDto.md) |  | [optional]
 **missing_color_profiles_conflict** | [**\Aurigma\AssetProcessor\Model\MissingColorProfilesConflictDto**](MissingColorProfilesConflictDto.md) |  | [optional]
 **missing_palettes_conflict** | [**\Aurigma\AssetProcessor\Model\MissingPalettesConflictDto**](MissingPalettesConflictDto.md) |  | [optional]
-**identification_conflict** | [**\Aurigma\AssetProcessor\Model\DesignCreateConflictDtoIdentificationConflict**](DesignCreateConflictDtoIdentificationConflict.md) |  | [optional]
+**identification_conflict** | [**\Aurigma\AssetProcessor\Model\DataAttributeImportConflictDtoIdentificationConflict**](DataAttributeImportConflictDtoIdentificationConflict.md) |  | [optional]
 **description** | **string** | Problem description. | [optional]
 **type** | [**\Aurigma\AssetProcessor\Model\ConflictType**](ConflictType.md) | Coflict type. | [optional]
 

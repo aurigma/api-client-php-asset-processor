@@ -3,6 +3,7 @@
 .travis.yml
 docs/Api/BuildInfoApi.md
 docs/Api/ColorProfileProcessorApi.md
+docs/Api/DataAttributeProcessorApi.md
 docs/Api/DataSchemaProcessorApi.md
 docs/Api/DataSetProcessorApi.md
 docs/Api/DesignProcessorApi.md
@@ -34,6 +35,12 @@ docs/Model/CreateBlankDesignModelBlankDesignSourceSettings.md
 docs/Model/CreateBlankDesignModelPreviewSettings.md
 docs/Model/CreateBlankToggleSetModel.md
 docs/Model/CreateDesignFromMockupModel.md
+docs/Model/DataAttributeDto.md
+docs/Model/DataAttributeImportConflictDto.md
+docs/Model/DataAttributeImportConflictDtoIdentificationConflict.md
+docs/Model/DataAttributeMetadata.md
+docs/Model/DataAttributeUpdateConflictDto.md
+docs/Model/DataAttributeValidationConflictDto.md
 docs/Model/DataSchemaDto.md
 docs/Model/DataSchemaLinkInfo.md
 docs/Model/DataSchemaLinksInfo.md
@@ -54,7 +61,6 @@ docs/Model/DesignCountPerSheetCalculationModelGap.md
 docs/Model/DesignCountPerSheetCalculationModelMargin.md
 docs/Model/DesignCountPerSheetCalculationResultDto.md
 docs/Model/DesignCreateConflictDto.md
-docs/Model/DesignCreateConflictDtoIdentificationConflict.md
 docs/Model/DesignDataSchemaMissingProblemDto.md
 docs/Model/DesignDataSchemaValidationProblemDto.md
 docs/Model/DesignDto.md
@@ -108,6 +114,7 @@ docs/Model/ImagePreviewFitMode.md
 docs/Model/ImagePreviewInterpolationMode.md
 docs/Model/ImagePreviewSettingsModel.md
 docs/Model/ImportColorProfileFromUrlModel.md
+docs/Model/ImportDataAttributeFromUrlModel.md
 docs/Model/ImportDataSchemaFromUrlModel.md
 docs/Model/ImportDataSetFromUrlModel.md
 docs/Model/ImportDesignFromUrlModel.md
@@ -173,6 +180,7 @@ git_push.sh
 lib/ApiException.php
 lib/Api/BuildInfoApi.php
 lib/Api/ColorProfileProcessorApi.php
+lib/Api/DataAttributeProcessorApi.php
 lib/Api/DataSchemaProcessorApi.php
 lib/Api/DataSetProcessorApi.php
 lib/Api/DesignProcessorApi.php
@@ -206,6 +214,12 @@ lib/Model/CreateBlankDesignModelBlankDesignSourceSettings.php
 lib/Model/CreateBlankDesignModelPreviewSettings.php
 lib/Model/CreateBlankToggleSetModel.php
 lib/Model/CreateDesignFromMockupModel.php
+lib/Model/DataAttributeDto.php
+lib/Model/DataAttributeImportConflictDto.php
+lib/Model/DataAttributeImportConflictDtoIdentificationConflict.php
+lib/Model/DataAttributeMetadata.php
+lib/Model/DataAttributeUpdateConflictDto.php
+lib/Model/DataAttributeValidationConflictDto.php
 lib/Model/DataSchemaDto.php
 lib/Model/DataSchemaLinkInfo.php
 lib/Model/DataSchemaLinksInfo.php
@@ -226,7 +240,6 @@ lib/Model/DesignCountPerSheetCalculationModelGap.php
 lib/Model/DesignCountPerSheetCalculationModelMargin.php
 lib/Model/DesignCountPerSheetCalculationResultDto.php
 lib/Model/DesignCreateConflictDto.php
-lib/Model/DesignCreateConflictDtoIdentificationConflict.php
 lib/Model/DesignDataSchemaMissingProblemDto.php
 lib/Model/DesignDataSchemaValidationProblemDto.php
 lib/Model/DesignDto.php
@@ -280,6 +293,7 @@ lib/Model/ImagePreviewFitMode.php
 lib/Model/ImagePreviewInterpolationMode.php
 lib/Model/ImagePreviewSettingsModel.php
 lib/Model/ImportColorProfileFromUrlModel.php
+lib/Model/ImportDataAttributeFromUrlModel.php
 lib/Model/ImportDataSchemaFromUrlModel.php
 lib/Model/ImportDataSetFromUrlModel.php
 lib/Model/ImportDesignFromUrlModel.php
